@@ -3,7 +3,7 @@
 This wiki is designed to explain how to use the code that Ross and Christy wrote originally for Valles Calderra and extended other sites and document the workflow going from the iPlant datastore to a finished project.
 
 You will need the following packages:
-library(dplR) "Dendrochronology Program Library in R" http://cran.r-project.org/web/packages/dplR/dplR.pdf 
+* library(dplR) "Dendrochronology Program Library in R" http://cran.r-project.org/web/packages/dplR/dplR.pdf 
 
 In addition to the code from github - you will need the following folder structure: 
 * /allometries
