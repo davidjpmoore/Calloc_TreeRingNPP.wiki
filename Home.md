@@ -5,6 +5,18 @@ This wiki is designed to explain how to use the code that Ross and Christy wrote
 You will need the following packages:
 * library(dplR) "Dendrochronology Program Library in R" http://cran.r-project.org/web/packages/dplR/dplR.pdf 
 
+* library(lattice) - graphics - http://cran.r-project.org/web/packages/lattice/index.html
+* library(reshape) - data handling - melt and cast - http://cran.r-project.org/web/packages/reshape/
+* library(car) - Fox Book functions - http://cran.r-project.org/web/packages/car/index.html
+* library(mgcv) - generalised additive mixed effects models - http://cran.r-project.org/web/packages/mgcv/index.html
+* library(nlme) - Gaussian linear and nonlinear mixed-effects models - http://cran.r-project.org/web/packages/nlme/index.html
+* library(lmeSplines) - splines splines spines - http://cran.r-project.org/web/packages/lmeSplines/index.html
+* library(splines) - **Package ‘splines’ was removed from the CRAN repository. Formerly available versions can be obtained from the archive.**
+* library(MASS) - bag of stats functions -Venables and Ripley - http://cran.r-project.org/web/packages/MASS/index.html
+* library(MuMIn) - information criteria & Model selection -http://cran.r-project.org/web/packages/MuMIn/index.html
+* library(ggplot2) - Wickham's Graphics Grammar - http://cran.r-project.org/web/packages/ggplot2/index.html
+* library(grid) *Package ‘grid’ was removed from the CRAN repository. Formerly available versions can be obtained from the archive.*
+
 In addition to the code from github - you will need the following folder structure: 
 * /allometries
 * /figures 
