@@ -29,6 +29,7 @@ In addition to the code from github - you will need the following folder structu
 '_figures_' should contain?
 
 '_processed_data_' should contain?
+* nothing when you begin but it will be populated with output files as you work through the scripts
 
 '_raw input files_' should contain four files:
 * Core_data_DOE_summer_2014
