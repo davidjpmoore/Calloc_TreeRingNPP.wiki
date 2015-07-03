@@ -19,10 +19,11 @@ In addition to the code from github - you will need the following folder structu
 * Core_data_DOE_summer_2014
 * DOE_plus_valles
 * raw_input_files_README
-* RWL_all_trees
+
 * ****NOTE WE SHOULD PROBABLY HAVE A SCRIPT THAT WRITES THESE FORMATS OR APPENDS NEW FILES TO OLD FILES****
 * ****NOTE THE FILE NAMES MIGHT NEED TO BE RECONSIDERED FOR CLARITY***
 * ****NOTE recommend that 'raw input files' folder name should not contain spaces****
 
 '_RWL_' should contain?
 ** function called "read.rwl"**
+* RWL_all_trees
