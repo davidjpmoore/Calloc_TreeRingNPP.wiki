@@ -15,7 +15,7 @@ You will need the following packages:
 * library(MASS) - bag of stats functions -Venables and Ripley - http://cran.r-project.org/web/packages/MASS/index.html
 * library(MuMIn) - information criteria & Model selection -http://cran.r-project.org/web/packages/MuMIn/index.html
 * library(ggplot2) - Wickham's Graphics Grammar - http://cran.r-project.org/web/packages/ggplot2/index.html
-* library(grid) *Package ‘grid’ was removed from the CRAN repository. Formerly available versions can be obtained from the archive.*
+* library(grid) **Package ‘grid’ was removed from the CRAN repository. Formerly available versions can be obtained from the archive.**
 
 In addition to the code from github - you will need the following folder structure: 
 * /allometries
