@@ -36,9 +36,9 @@ In addition to the code from github - you will need the following folder structu
 * DOE_plus_valles
 * raw_input_files_README
 
-* ****NOTE WE SHOULD PROBABLY HAVE A SCRIPT THAT WRITES THESE FORMATS OR APPENDS NEW FILES TO OLD FILES****
-* ****NOTE THE FILE NAMES MIGHT NEED TO BE RECONSIDERED FOR CLARITY***
-* ****NOTE recommend that 'raw input files' folder name should not contain spaces****
+* **NOTE WE SHOULD PROBABLY HAVE A SCRIPT THAT WRITES THESE FORMATS OR APPENDS NEW FILES TO OLD FILES**
+* **NOTE THE FILE NAMES MIGHT NEED TO BE RECONSIDERED FOR CLARITY**
+* **NOTE recommend that 'raw input files' folder name should not contain spaces**
 
 '_RWL_' should contain:
 * RWL_all_trees
