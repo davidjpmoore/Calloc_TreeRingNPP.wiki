@@ -24,7 +24,7 @@ In addition to the code from github - you will need the following folder structu
 * /raw input files
 * /RWL
 
-'_allometries_' should contain?
+**'_allometries_'** should contain?
 Files:
 /allometry/R/AllomAve.R
 /allometry/R/query.allom.data.R
@@ -33,12 +33,12 @@ Files:
 
 /allometry/data/Table3_GTR-NE-319.v2_RossAdendum4.csv
 
-'_figures_' should contain?
+**'_figures_'** should contain?
 
-'_processed_data_' should contain?
+**'_processed_data_'** should contain?
 * nothing when you begin but it will be populated with output files as you work through the scripts
 
-'_raw input files_' should contain four files:
+**'_raw input files_'** should contain four files:
 * Core_data_DOE_summer_2014
 * DOE_plus_valles
 * raw_input_files_README
@@ -47,5 +47,5 @@ Files:
 * **NOTE THE FILE NAMES MIGHT NEED TO BE RECONSIDERED FOR CLARITY**
 * **NOTE recommend that 'raw input files' folder name should not contain spaces**
 
-'_RWL_' should contain:
+**'_RWL_'** should contain:
 * RWL_all_trees
