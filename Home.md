@@ -19,20 +19,25 @@ You will need the following packages:
 
 In addition to the code from github - you will need the following folder structure: 
 * /allometries
+* /allometry
 * /figures 
 * /processed_data
 * /raw input files
 * /RWL
 
 **'_allometries_'** should contain?
+
+**'_allometry_'** 
+
 Files:
 /allometry/R/AllomAve.R
 /allometry/R/query.allom.data.R
 /allometry/R/allom.BayesFit.R
 /allometry/R/read.allom.data.R
+-scripts from the [PECAN](https://github.com/PecanProject/pecan) allometry module
 
 /allometry/data/Table3_GTR-NE-319.v2_RossAdendum4.csv
-
+-file containing the allometry database with additions from Ross
 **'_figures_'** should contain?
 
 **'_processed_data_'** should contain?
