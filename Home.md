@@ -25,6 +25,13 @@ In addition to the code from github - you will need the following folder structu
 * /RWL
 
 '_allometries_' should contain?
+Files:
+/allometry/R/AllomAve.R
+/allometry/R/query.allom.data.R
+/allometry/R/allom.BayesFit.R
+/allometry/R/read.allom.data.R
+
+/allometry/data/Table3_GTR-NE-319.v2_RossAdendum4.csv
 
 '_figures_' should contain?
 
