@@ -11,7 +11,8 @@ You will need the following packages:
 * library(mgcv) - generalised additive mixed effects models - http://cran.r-project.org/web/packages/mgcv/index.html
 * library(nlme) - Gaussian linear and nonlinear mixed-effects models - http://cran.r-project.org/web/packages/nlme/index.html
 * library(lmeSplines) - splines splines spines - http://cran.r-project.org/web/packages/lmeSplines/index.html
-* library(splines) - **Package ‘splines’ was removed from the CRAN repository. Formerly available versions can be obtained from the archive.**
+* library(splines) - **Package ‘splines’ was removed from the CRAN repository. Formerly available versions can be obtained from the archive.** Do not remove that package from the script. It is the basis for all of the gap filling to come. You can still pull the package out of the archive here: 
+http://cran.r-project.org/src/contrib/Archive/splines/
 * library(MASS) - bag of stats functions -Venables and Ripley - http://cran.r-project.org/web/packages/MASS/index.html
 * library(MuMIn) - information criteria & Model selection -http://cran.r-project.org/web/packages/MuMIn/index.html
 * library(ggplot2) - Wickham's Graphics Grammar - http://cran.r-project.org/web/packages/ggplot2/index.html
