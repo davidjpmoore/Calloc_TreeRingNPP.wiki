@@ -45,7 +45,7 @@ Files:
 * Core_data_DOE_summer_2014
 * DOE_plus_valles
 * raw_input_files_README
-*tree_metadata_DOE_plus_valles.csv
+* tree_metadata_DOE_plus_valles.csv
 
 * **NOTE WE SHOULD PROBABLY HAVE A SCRIPT THAT WRITES THESE FORMATS OR APPENDS NEW FILES TO OLD FILES**
 * **NOTE THE FILE NAMES MIGHT NEED TO BE RECONSIDERED FOR CLARITY**
