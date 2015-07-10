@@ -31,10 +31,10 @@ In addition to the code from github - you will need the following folder structu
 **'_allometry_'** houses the PEcAn allometry modules
 
 * Files:
-** /allometry/R/AllomAve.R
-** /allometry/R/query.allom.data.R
-** /allometry/R/allom.BayesFit.R
-** /allometry/R/read.allom.data.R
+  */allometry/R/AllomAve.R
+  */allometry/R/query.allom.data.R
+  */allometry/R/allom.BayesFit.R
+  */allometry/R/read.allom.data.R
 -scripts from the [PECAN](https://github.com/PecanProject/pecan) allometry module
 
 /allometry/data/Table3_GTR-NE-319.v2.csv
