@@ -28,7 +28,7 @@ In addition to the code from github - you will need the following folder structu
 
 **'_allometries_'** will house the allometry pdf's and .Rdata files that PEcAn will generate.
 
-**'_allometries_'** houses the PEcAn allometry modules
+**'_allometry_'** houses the PEcAn allometry modules
 Files:
 /allometry/R/AllomAve.R
 /allometry/R/query.allom.data.R
