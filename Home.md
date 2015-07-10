@@ -23,7 +23,7 @@ In addition to the code from github - you will need the following folder structu
 * /allometries
 * /figures 
 * /processed_data
-* /raw input files
+* /raw_input_files
 * /RWL
 
 **'_allometries_'** will house the allometry pdf's and .Rdata files that PEcAn will generate.
