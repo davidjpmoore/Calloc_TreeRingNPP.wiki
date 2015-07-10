@@ -19,6 +19,7 @@ http://cran.r-project.org/src/contrib/Archive/splines/
 * library(grid) **Package ‘grid’ was removed from the CRAN repository. Formerly available versions can be obtained from the archive.**
 
 In addition to the code from github - you will need the following folder structure: 
+* /allometry
 * /allometries
 * /figures 
 * /processed_data
